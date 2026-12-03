@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="T_EXAME_T_PROVA_FK" directorySegmentName="seg_0" id="49A502A2-945E-B2DF-7DD6-C270E4926F20">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<generatorID>735A45BD-2E34-EDBA-37B6-BCE3200BEFBB</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<sourcePk>61CC70DF-7A94-D472-AD2E-3F31AF586147</sourcePk>
+<identifying>true</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B047A325-6545-5A83-2029-0DE544D371DE</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>59D43E3B-7DCC-923A-CE6D-1E166D96148B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>CASCADE</deleteRule>
+</Relation>

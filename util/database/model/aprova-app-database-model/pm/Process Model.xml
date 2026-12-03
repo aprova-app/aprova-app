@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="6FAC4E1B-14D0-2C98-65AF-A58AC0DDD3FD">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 16:40:50 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

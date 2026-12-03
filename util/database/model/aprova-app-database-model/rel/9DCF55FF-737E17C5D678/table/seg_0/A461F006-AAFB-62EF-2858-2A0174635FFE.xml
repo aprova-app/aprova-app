@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A461F006-AAFB-62EF-2858-2A0174635FFE" name="T_ALTERNATIVA">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:30:12 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<ordsAlias>table_5</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CD_ALTERNATIVA" id="0CAEA96E-15D4-CD65-52AD-A745DBF2C761">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:43:38 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CD_QUESTAO" id="7855D25D-5459-C971-8431-1377B1A77AB3">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:46:19 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="774ADC6C-542F-A1C6-C087-EE22830BA99A" referredColumn="4530D291-EEEE-3CF7-3698-6E7C49B868C9"/>
+</associations>
+</Column>
+<Column name="DS_LETRA" id="5ED3116D-9952-5BA5-B355-DBFF4C474082">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:16:59 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1 CHAR</dataTypeSize>
+<ownDataTypeParameters>1 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TX_TEXTO" id="0928A132-7924-DC48-8380-AD92F8B9B98A">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:17:34 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9999 CHAR</dataTypeSize>
+<ownDataTypeParameters>9999 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="URL_IMAGE" id="28A45CA5-DE46-3219-E4A8-02CB487DAF3C">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:17:56 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>1000 CHAR</dataTypeSize>
+<ownDataTypeParameters>1000 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IN_CORRETO" id="FFC6DF05-7FE7-0A0B-CE4C-3FB832021890">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:20:15 UTC</createdTime>
+<comment><![CDATA[Indica se a questão está ou não correta.]]></comment>
+<commentInRDBMS><![CDATA[Indica se a questão está ou não correta.]]></commentInRDBMS>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1 BYTE</dataTypeSize>
+<ownDataTypeParameters>1 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DT_CADASTRO" id="49B036C9-3DB1-ADDA-BEDD-5421A49BC21B">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:18:25 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ST_ATIVO" id="9C1EF290-FDF8-2AF5-037B-647F02B077F3">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:18:53 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1 CHAR</dataTypeSize>
+<ownDataTypeParameters>1 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A984AC0F-B65E-6D25-C53E-12929A045198" name="T_ALTERNATIVA_PK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:45:07 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0CAEA96E-15D4-CD65-52AD-A745DBF2C761"/>
+<colUsage columnID="7855D25D-5459-C971-8431-1377B1A77AB3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="71F289F3-D54B-9977-63FF-96BC1FC0B9A1" name="T_ALTERNATIVA_T_QUESTAO_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:46:19 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7855D25D-5459-C971-8431-1377B1A77AB3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

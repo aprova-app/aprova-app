@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="T_QUESTAO_T_IDIOMA_FK" directorySegmentName="seg_0" id="28D4D22C-29CA-CF2F-F64A-4D92A04B5007">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<generatorID>790AAFED-0C7D-8259-6689-09AFF15EAA01</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<sourcePk>4270977C-9218-068F-830F-C56E131203DF</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>490BCF8D-AA38-BD15-4279-B3847B46FADC</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>CD891391-AAED-699D-C598-F73738D2D209</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

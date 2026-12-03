@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="T_QUESTAO_T_DICIPLINA_FK" directorySegmentName="seg_0" id="B690D214-8A3A-12FC-E783-B64095393D76">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<generatorID>7DCD0CCD-C5F4-EACB-99B7-EAE0EB4532EB</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<sourcePk>1DA3AC44-113D-3C74-C8EE-60B9015626E0</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>9EC1260A-5B36-1D2B-ECD9-82236912A3F6</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>CD891391-AAED-699D-C598-F73738D2D209</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

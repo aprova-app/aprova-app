@@ -1,0 +1,124 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="59D43E3B-7DCC-923A-CE6D-1E166D96148B" name="T EDICAO">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<generatorID>9FF7C6D3-64EB-AA07-820A-95854B45BD7B</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="CD EDICAO" id="C26CDEE5-7FD0-2278-1826-CA693A25F983">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<generatorID>96FB1EB7-FD5E-9745-D87C-E40DB35964EA</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CD PROVA" id="16253E35-4231-DAFC-61AC-06C6D1F5355D">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<generatorID>49A502A2-945E-B2DF-7DD6-C270E4926F20</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<referedAttribute>0BA24988-4985-A866-EC54-5DB63D7C98C3</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NR ANO APLICACAO" id="FD9B330E-8BD4-D976-35C6-4B824E0E03AE">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<generatorID>F883CFC5-94A8-6443-BA23-77999E89E935</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NR EDICAO" id="CFFD9BFC-8F1E-383E-A597-A6D5A047E15A">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<comment><![CDATA[Indica se a serie de aplicação do exame.
+As vezes um exame pode ser aplicado mais de uma vez ao ano.]]></comment>
+<commentInRDBMS><![CDATA[Indica se a serie de aplicação do exame.
+As vezes um exame pode ser aplicado mais de uma vez ao ano.]]></commentInRDBMS>
+<generatorID>52AABF94-25F3-5231-1A1C-2654DCA985F2</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DT CADASTRO" id="F0299D63-D47C-67EA-5D85-CAF89213B1A7">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<comment><![CDATA[Data em que o exame foi incluido na base]]></comment>
+<commentInRDBMS><![CDATA[Data em que o exame foi incluido na base]]></commentInRDBMS>
+<generatorID>E12B8F95-B686-FC8B-6079-F1264904707B</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ST ATIVO" id="93EF2F9A-2537-FBF9-8B45-0040F4DE8346">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<comment><![CDATA[A = Ativo | I = Inativo para evitar Hard Delete na base]]></comment>
+<commentInRDBMS><![CDATA[A = Ativo | I = Inativo]]></commentInRDBMS>
+<generatorID>21811BD7-D796-D09B-45D9-7A9AAAD38C6A</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1 CHAR</dataTypeSize>
+<ownDataTypeParameters>1 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7ECEC966-6CCE-4707-C666-5AF55360EE4F" name="T EXAME PK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<generatorID>FB79CAF4-E2A2-24A7-AD20-63609B078BD1</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C26CDEE5-7FD0-2278-1826-CA693A25F983</attributeRef>
+<attributeRef>16253E35-4231-DAFC-61AC-06C6D1F5355D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

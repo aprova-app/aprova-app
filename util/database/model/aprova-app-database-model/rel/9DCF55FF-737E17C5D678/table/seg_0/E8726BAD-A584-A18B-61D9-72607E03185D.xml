@@ -1,0 +1,67 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E8726BAD-A584-A18B-61D9-72607E03185D" name="T_IDIOMA">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:48:47 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<ordsAlias>table_4</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CD_IDIOMA" id="980A703B-6098-B43B-4A42-6877AD380FB8">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:48:47 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DS_IDIOMA" id="15F14DF3-318E-CD88-C092-61B1D1BA49EE">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:48:47 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DT_CADASTRO" id="29953D5D-5465-5CA9-35E4-DB8C76E02290">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:48:47 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ST_ATIVO" id="994DDABC-EC6A-185B-13A4-470180B3B57E">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:48:47 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1 CHAR</dataTypeSize>
+<ownDataTypeParameters>1 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FA87FDB5-BFE8-23C7-1AA9-46FF43E743D0" name="T_IDIOMA_PK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:48:47 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="980A703B-6098-B43B-4A42-6877AD380FB8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

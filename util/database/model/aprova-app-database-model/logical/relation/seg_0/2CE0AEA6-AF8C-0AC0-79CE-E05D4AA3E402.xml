@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="T_RESPOSTA_T_ALTERNATIVA_FK" directorySegmentName="seg_0" id="2CE0AEA6-AF8C-0AC0-79CE-E05D4AA3E402">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<generatorID>04BD908B-DF40-356F-C50D-E920AF9A7169</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<sourcePk>7F0C8302-E3A7-B7C0-BE2C-1F14132876F2</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>AC0BCA19-7B09-D0BC-748D-29C109CEC1B8</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>0D97C4C6-6AD7-2E60-A387-498C1E650352</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

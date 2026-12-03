@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="43E90CC9-81B3-34AC-FFC0-90C1A47AC18C">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 16:40:50 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>

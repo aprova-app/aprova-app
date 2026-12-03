@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="ACBC018A-F1B4-0047-0752-B2B80D5B0AA4" name="T USUARIO EVOLUCAO">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>91B12590-13B1-A2D3-BCD4-8E63102FC72A</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="CD REGISTRO" id="DF2873F5-3F80-5FA8-6BB1-198377AF8528">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>806E424F-67E5-E88E-ED98-3D5AEE3BB0E1</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CD USUARIO" id="14FCB6B7-C467-FE47-0295-558EB0D6F62E">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>E9FE066C-A74D-119F-8537-270E32676E07</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<referedAttribute>D564EF59-4EBF-471E-CB39-42D3EC89DF7A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CD CLASSE" id="22EC77C1-46D8-1CBF-F12A-3A4449273305">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>A5BFEBFD-120A-8D27-E1E4-F8E4FE4EE372</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<referedAttribute>00F8BC74-8C75-A494-EBC5-B3875639B598</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DT ALTERACAO" id="54C53B8A-2F56-F041-7051-E7A8E930DD1E">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>3AF4F078-472F-B87B-178C-FC0E8372076B</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FBD553E2-DA5C-2C04-B857-8D3EE3F2B376" name="T USUARIO EVOLUCAO PK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>0C7AB244-3F82-A999-AEB9-E4A74B51CC35</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>DF2873F5-3F80-5FA8-6BB1-198377AF8528</attributeRef>
+<attributeRef>14FCB6B7-C467-FE47-0295-558EB0D6F62E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

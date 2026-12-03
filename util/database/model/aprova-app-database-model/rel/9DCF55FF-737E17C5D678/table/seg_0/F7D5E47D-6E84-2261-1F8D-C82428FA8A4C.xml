@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F7D5E47D-6E84-2261-1F8D-C82428FA8A4C" name="T_EXAME">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 16:50:43 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<ordsAlias>table_2</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CD_EXAME" id="F7314DD0-60BB-FA0E-E1E0-3B1958131BE7">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 17:12:51 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DS_EXAME" id="1849B609-5B4B-E8B2-44FE-B62F440939BA">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:26:05 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>300 CHAR</dataTypeSize>
+<ownDataTypeParameters>300 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DT_CADASTRO" id="66FB0F8C-8A23-6906-4C72-C4452FA8B614">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:26:37 UTC</createdTime>
+<comment><![CDATA[Data e hora de cadastro do exame]]></comment>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ST_ATIVO" id="7664C4D8-5583-F289-2EBF-E239AA9F1D16">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:26:05 UTC</createdTime>
+<comment><![CDATA[Indica se o exame está ativo ou não.
+Soft  Delete
+A = Ativo | I = Inativo
+]]></comment>
+<commentInRDBMS><![CDATA[A = Ativo | I = Inativo]]></commentInRDBMS>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1 CHAR</dataTypeSize>
+<ownDataTypeParameters>1 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7AC3EE09-269B-C05C-734F-9D74C6E8D25D" name="T_PROVA_PK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 17:12:51 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F7314DD0-60BB-FA0E-E1E0-3B1958131BE7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

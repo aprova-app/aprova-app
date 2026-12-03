@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C49D2D15-E27C-43FB-09ED-9D6583CEB7D7" containerWithKeyObject="71695596-C39F-282E-AEB4-933D5A31A238" localFKIndex="4D381D1B-9B74-F824-42FC-AD19A9401BD5" name="T_SIMULADO_QUESTAO_T_QUESTAO_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:40:46 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<referredTableLongName>T_QUESTAO</referredTableLongName>
+<deleteRule>CASCADE</deleteRule>
+<referredTableID>4DB637CA-C01E-F8D7-35E3-E5F0445AD527</referredTableID>
+<keyObject>FC3EC9C0-C0EB-4AC6-7BDF-AF30B11AC23A</keyObject>
+<referredKeyID>FC3EC9C0-C0EB-4AC6-7BDF-AF30B11AC23A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CD_QUESTAO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DFECD65C-1BAC-C7FB-09F4-E8BA8064FC31" containerWithKeyObject="4DB637CA-C01E-F8D7-35E3-E5F0445AD527" localFKIndex="4ED04A0B-C145-8636-A97D-90F570D723D3" name="T_QUESTAO_T_NIVEL_DIFICULDADE_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:15:24 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<referredTableLongName>T_NIVEL_DIFICULDADE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>8CF321D9-2602-423B-C7C1-6554DD78A8B8</referredTableID>
+<keyObject>A2BCAE5D-BA04-6216-C545-5F234492B341</keyObject>
+<referredKeyID>A2BCAE5D-BA04-6216-C545-5F234492B341</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CD_NIVEL</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

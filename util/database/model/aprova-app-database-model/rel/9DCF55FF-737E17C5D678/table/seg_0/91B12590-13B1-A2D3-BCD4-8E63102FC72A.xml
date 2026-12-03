@@ -1,0 +1,95 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="91B12590-13B1-A2D3-BCD4-8E63102FC72A" name="T_USUARIO_EVOLUCAO">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:20:57 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<ordsAlias>table_20</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CD_REGISTRO" id="806E424F-67E5-E88E-ED98-3D5AEE3BB0E1">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:21:35 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CD_USUARIO" id="C9066B2D-6F6E-B63F-0AEE-F966CD25E78D">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:22:20 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="93E03456-6DB2-D9F1-C981-3560902AD64A" referredColumn="D2F40D80-9011-43D9-AA78-4F6459E071F4"/>
+</associations>
+</Column>
+<Column name="CD_CLASSE" id="37A6D50C-3031-AE7F-1BCE-A5965A532F02">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:22:11 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="67986ED9-0A25-74B4-5961-55974AEBFB0D" referredColumn="9CFF4AEE-EAFF-2FAC-1470-BA9830E7A949"/>
+</associations>
+</Column>
+<Column name="DT_ALTERACAO" id="3AF4F078-472F-B87B-178C-FC0E8372076B">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:21:51 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0C7AB244-3F82-A999-AEB9-E4A74B51CC35" name="T_USUARIO_EVOLUCAO_PK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:21:35 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="806E424F-67E5-E88E-ED98-3D5AEE3BB0E1"/>
+<colUsage columnID="C9066B2D-6F6E-B63F-0AEE-F966CD25E78D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0DD6E468-DBE9-3136-81C1-449A68285AAA" name="T_USUARIO_EVOLUCAO_T_CLASSE_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:22:11 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="37A6D50C-3031-AE7F-1BCE-A5965A532F02"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="830C27BB-3E7C-CD8A-E9C6-A7475060F150" name="T_USUARIO_EVOLUCAO_T_USUARIO_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:22:20 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C9066B2D-6F6E-B63F-0AEE-F966CD25E78D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

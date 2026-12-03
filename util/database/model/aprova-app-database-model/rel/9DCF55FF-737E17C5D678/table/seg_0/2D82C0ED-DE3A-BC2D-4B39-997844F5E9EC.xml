@@ -1,0 +1,67 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2D82C0ED-DE3A-BC2D-4B39-997844F5E9EC" name="T_DICIPLINA">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:32:19 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<ordsAlias>table_4</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CD_DICIPLINA" id="B739B069-E59C-E3D5-EFE8-6375B920BA59">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:36:12 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DS_DICIPLINA" id="60EC9B25-0A54-64FB-A932-86674DEE9D84">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:37:46 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DT_CADASTRO" id="F0FB191C-63FA-CE58-5FE0-E6E67B87237E">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:38:25 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ST_ATIVO" id="16667FB3-2C7D-4D34-8BF3-1C29E3FB4AFA">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:38:04 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1 CHAR</dataTypeSize>
+<ownDataTypeParameters>1 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="71088365-3251-2957-849D-0DDD8E3BA984" name="T_DICIPLINA_PK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:36:23 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B739B069-E59C-E3D5-EFE8-6375B920BA59"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

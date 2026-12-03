@@ -1,0 +1,145 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5824DFFB-03E8-857A-818C-1A82CC88585B" name="T_RESPOSTA">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:46:41 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<ordsAlias>table_16</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CD_RESPOSTA" id="0E9D846E-A9CA-E8EB-DA8B-7302CA894954">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:48:15 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CD_ALTERNATIVA" id="2232A8A3-8327-7221-C0FC-E790EF604374">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:06:22 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="04BD908B-DF40-356F-C50D-E920AF9A7169" referredColumn="0CAEA96E-15D4-CD65-52AD-A745DBF2C761"/>
+</associations>
+</Column>
+<Column name="CD_QUESTAO" id="4F025B18-3729-43DA-5131-56E2BBAFB869">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:06:22 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="04BD908B-DF40-356F-C50D-E920AF9A7169" referredColumn="7855D25D-5459-C971-8431-1377B1A77AB3"/>
+</associations>
+</Column>
+<Column name="CD_USUARIO" id="43415739-2B35-0993-A58D-AB0007F83898">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:49:56 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="595DB647-4717-F4E9-BBF4-40993631102C" referredColumn="D2F40D80-9011-43D9-AA78-4F6459E071F4"/>
+</associations>
+</Column>
+<Column name="CD_SIMULADO" id="FFF265D1-B5C6-1DDA-7F9E-E0A0E36B83D4">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:55:07 UTC</createdTime>
+<comment><![CDATA[Indica se essa resposta pertence a algum simulado.]]></comment>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="60CB560A-E935-7CCC-1D84-A2A85756DCCA" referredColumn="DD52F004-96B5-FE94-FC9B-13D6692F71FF"/>
+</associations>
+</Column>
+<Column name="DT_RESPOSTA" id="6207BE7A-B2B5-81D2-AA25-EFF80EB4C982">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:48:40 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IN_ACERTOU" id="DB2EC225-289E-65BC-E7C5-DC9C15FD05AB">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:49:26 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1 BYTE</dataTypeSize>
+<ownDataTypeParameters>1 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FCA85F24-C526-EBAF-F161-2986653097A0" name="T_RESPOSTA_PK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:48:15 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0E9D846E-A9CA-E8EB-DA8B-7302CA894954"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B6B8E6A7-FBA1-BC90-82EC-82578BB03383" name="T_SIMULADO_RESPOSTA_T_USUARIO_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:49:56 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="43415739-2B35-0993-A58D-AB0007F83898"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F786787F-557E-ACB3-C51E-B33F225BC9FE" name="T_RESPOSTA_T_SIMULADO_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:55:07 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FFF265D1-B5C6-1DDA-7F9E-E0A0E36B83D4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3FBA4AAD-833E-14CC-02F3-9AAC618C30D1" name="T_RESPOSTA_T_ALTERNATIVA_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:06:22 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2232A8A3-8327-7221-C0FC-E790EF604374"/>
+<colUsage columnID="4F025B18-3729-43DA-5131-56E2BBAFB869"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

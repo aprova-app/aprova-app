@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="977E476A-6489-1E3F-F275-F42E02643114" mainViewID="297397B5-8145-0C4F-2FA6-38EEF92D29AC">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 16:40:50 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

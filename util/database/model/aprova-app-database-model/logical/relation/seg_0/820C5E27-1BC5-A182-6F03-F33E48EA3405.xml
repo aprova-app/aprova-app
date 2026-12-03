@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="T_QUESTAO_T_NIVEL_DIFICULDADE_FK" directorySegmentName="seg_0" id="820C5E27-1BC5-A182-6F03-F33E48EA3405">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:12:58 UTC</createdTime>
+<generatorID>DFECD65C-1BAC-C7FB-09F4-E8BA8064FC31</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<sourcePk>0D56BDA2-820D-69E4-0380-86ED89045C16</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>EA9A5F1A-9FBA-F564-3D97-9A01704FAC8C</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>CD891391-AAED-699D-C598-F73738D2D209</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,232 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4DB637CA-C01E-F8D7-35E3-E5F0445AD527" name="T_QUESTAO">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:29:48 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<ordsAlias>table_4</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CD_QUESTAO" id="4530D291-EEEE-3CF7-3698-6E7C49B868C9">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:33:13 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CD_EDICAO" id="06DB5177-0356-3EF2-CEE3-DE135EED5072">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:34:04 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6D9ED6F9-93EC-D0FB-9959-893D6B2AE656" referredColumn="96FB1EB7-FD5E-9745-D87C-E40DB35964EA"/>
+</associations>
+</Column>
+<Column name="CD_PROVA" id="6EFA4653-2FEB-FD8B-86C2-E93DBBDF796F">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:35:08 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6D9ED6F9-93EC-D0FB-9959-893D6B2AE656" referredColumn="052142E4-C7CD-C716-536B-1052CA9DF263"/>
+</associations>
+</Column>
+<Column name="CD_DICIPLINA" id="2078668F-E1BE-1C00-697A-3C762B310074">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:41:52 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7DCD0CCD-C5F4-EACB-99B7-EAE0EB4532EB" referredColumn="B739B069-E59C-E3D5-EFE8-6375B920BA59"/>
+</associations>
+</Column>
+<Column name="CD_IDIOMA" id="665EE67E-C2D9-F597-A212-F16ACD200F69">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:49:50 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="790AAFED-0C7D-8259-6689-09AFF15EAA01" referredColumn="980A703B-6098-B43B-4A42-6877AD380FB8"/>
+</associations>
+</Column>
+<Column name="CD_NIVEL" id="0743D54A-D8DC-BF76-DD4C-365F21C74F5C">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:15:24 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DFECD65C-1BAC-C7FB-09F4-E8BA8064FC31" referredColumn="EB8E8849-D3C2-E4EE-278A-E7EF109A31EE"/>
+</associations>
+</Column>
+<Column name="NR_INDEX" id="883C8E6F-5EA2-C184-646F-9934F7A3EA09">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:08:41 UTC</createdTime>
+<comment><![CDATA[Número da questão na prova.]]></comment>
+<commentInRDBMS><![CDATA[Número da questão na prova.]]></commentInRDBMS>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TX_ENUNCIADO" id="EB1011FB-B342-7798-0576-6D811390EECF">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:03:14 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>99999 CHAR</dataTypeSize>
+<ownDataTypeParameters>99999 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TX_INTRODUCAO" id="2ED247F8-6BE4-CEBB-CBED-4CCB45DD9708">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:04:06 UTC</createdTime>
+<comment><![CDATA[Introdução a questão]]></comment>
+<commentInRDBMS><![CDATA[Introdução a questao]]></commentInRDBMS>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10000 CHAR</dataTypeSize>
+<ownDataTypeParameters>10000 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="URL_FILE" id="9E1B3806-61E3-063B-082D-351AEF0CA67F">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:05:55 UTC</createdTime>
+<comment><![CDATA[URL para imagem.]]></comment>
+<commentInRDBMS><![CDATA[URL para imagem.]]></commentInRDBMS>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>1000 CHAR</dataTypeSize>
+<ownDataTypeParameters>1000 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NR_SCORE_DIFICULDADE" id="3BF3F355-68CC-817F-3A19-B036A32CD4B2">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:10:46 UTC</createdTime>
+<comment><![CDATA[Indica o score de dificuldade da questão.]]></comment>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT020</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DT_CADASTRO" id="75A53A43-750D-F212-6CC0-75A98FE648A4">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:11:09 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ST_ATIVO" id="33C9272E-9D91-9638-3513-3F7EB829E842">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:11:28 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1 CHAR</dataTypeSize>
+<ownDataTypeParameters>1 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FC3EC9C0-C0EB-4AC6-7BDF-AF30B11AC23A" name="T_QUESTAO_PK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:33:50 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4530D291-EEEE-3CF7-3698-6E7C49B868C9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A46DCE0B-1D5C-9F0B-9076-B133E1FCEA84" name="T_QUESTAO_T_EDICAO_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:34:04 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="06DB5177-0356-3EF2-CEE3-DE135EED5072"/>
+<colUsage columnID="6EFA4653-2FEB-FD8B-86C2-E93DBBDF796F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E1D3645C-CD17-4629-1550-980772E7354F" name="T_QUESTAO_T_DICIPLINA_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:41:52 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2078668F-E1BE-1C00-697A-3C762B310074"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="99D2D1E3-FE86-4268-ED83-90A7F00B42BA" name="T_QUESTAO_T_IDIOMA_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:49:50 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="665EE67E-C2D9-F597-A212-F16ACD200F69"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4ED04A0B-C145-8636-A97D-90F570D723D3" name="T_QUESTAO_T_NIVEL_DIFICULDADE_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 21:15:24 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0743D54A-D8DC-BF76-DD4C-365F21C74F5C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

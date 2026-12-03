@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="7DCD0CCD-C5F4-EACB-99B7-EAE0EB4532EB" containerWithKeyObject="4DB637CA-C01E-F8D7-35E3-E5F0445AD527" localFKIndex="E1D3645C-CD17-4629-1550-980772E7354F" name="T_QUESTAO_T_DICIPLINA_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:41:52 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<referredTableLongName>T_DICIPLINA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2D82C0ED-DE3A-BC2D-4B39-997844F5E9EC</referredTableID>
+<keyObject>71088365-3251-2957-849D-0DDD8E3BA984</keyObject>
+<referredKeyID>71088365-3251-2957-849D-0DDD8E3BA984</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CD_DICIPLINA</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

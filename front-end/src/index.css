@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  @apply text-base leading-6 text-brand-text;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+[data-theme="dark"] body,
+[data-theme="dark"] .min-h-screen,
+[data-theme="dark"] .bg-brand-bg {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+[data-theme="dark"] .bg-white {
+  background-color: #1f2937;
+}
+
+[data-theme="dark"] .bg-brand-soft {
+  background-color: #26374b;
+}
+
+[data-theme="dark"] .bg-brand-placeholder {
+  background-color: #334155;
+}
+
+[data-theme="dark"] .text-brand-text {
+  color: #f3f4f6;
+}
+
+[data-theme="dark"] .text-brand-muted,
+[data-theme="dark"] .text-gray-500,
+[data-theme="dark"] .text-gray-600,
+[data-theme="dark"] .text-gray-700 {
+  color: #b8c2d1;
+}
+
+[data-theme="dark"] .border-brand-border {
+  border-color: #374151;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+[data-text-size="large"] body {
+  font-size: 1.12rem;
+}
+
+[data-text-size="large"] .text-xs {
+  font-size: calc(0.75rem * 1.12);
+}
+
+[data-text-size="large"] .text-sm {
+  font-size: calc(0.875rem * 1.12);
+}
+
+[data-text-size="large"] .text-base {
+  font-size: calc(1rem * 1.12);
+}
+
+[data-text-size="large"] .text-lg {
+  font-size: calc(1.125rem * 1.12);
+}
+
+[data-text-size="large"] .text-xl {
+  font-size: calc(1.25rem * 1.12);
+}
+
+[data-text-size="large"] .text-2xl {
+  font-size: calc(1.5rem * 1.12);
+}
+
+[data-text-size="large"] .text-3xl {
+  font-size: calc(1.875rem * 1.12);
+}
+
+[data-text-size="large"] .text-4xl {
+  font-size: calc(2.25rem * 1.12);
+}
+
+[data-text-size="large"] .text-5xl {
+  font-size: calc(3rem * 1.12);
+}
+
+[data-text-size="large"] .text-6xl {
+  font-size: calc(3.75rem * 1.12);
+}
+
+:root[data-high-contrast="true"] body,
+:root[data-high-contrast="true"] .min-h-screen,
+:root[data-high-contrast="true"] .bg-brand-bg {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+:root[data-high-contrast="true"] .bg-white {
+  background-color: #ffffff;
+}
+
+:root[data-high-contrast="true"] .bg-brand-soft {
+  background-color: #dbeafe;
+}
+
+:root[data-high-contrast="true"] .text-brand-text,
+:root[data-high-contrast="true"] .text-brand-muted,
+:root[data-high-contrast="true"] .text-gray-500,
+:root[data-high-contrast="true"] .text-gray-600,
+:root[data-high-contrast="true"] .text-gray-700 {
+  color: #111111;
+}
+
+:root[data-high-contrast="true"] .border-brand-border,
+:root[data-high-contrast="true"] input,
+:root[data-high-contrast="true"] select,
+:root[data-high-contrast="true"] textarea {
+  border-color: #4b5563;
+}
+
+:root[data-high-contrast="true"] a,
+:root[data-high-contrast="true"] button:focus-visible,
+:root[data-high-contrast="true"] input:focus-visible,
+:root[data-high-contrast="true"] select:focus-visible,
+:root[data-high-contrast="true"] textarea:focus-visible {
+  outline-color: #003f8c;
+}
+
+:root[data-theme="dark"][data-high-contrast="true"] body,
+:root[data-theme="dark"][data-high-contrast="true"] .min-h-screen,
+:root[data-theme="dark"][data-high-contrast="true"] .bg-brand-bg,
+:root[data-theme="dark"][data-high-contrast="true"] .bg-white {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+:root[data-theme="dark"][data-high-contrast="true"] .bg-brand-soft {
+  background-color: #172554;
+}
+
+:root[data-theme="dark"][data-high-contrast="true"] .text-brand-text,
+:root[data-theme="dark"][data-high-contrast="true"] .text-brand-muted,
+:root[data-theme="dark"][data-high-contrast="true"] .text-gray-500,
+:root[data-theme="dark"][data-high-contrast="true"] .text-gray-600,
+:root[data-theme="dark"][data-high-contrast="true"] .text-gray-700 {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"][data-high-contrast="true"] .border-brand-border,
+:root[data-theme="dark"][data-high-contrast="true"] input,
+:root[data-theme="dark"][data-high-contrast="true"] select,
+:root[data-theme="dark"][data-high-contrast="true"] textarea {
+  border-color: #d1d5db;
+}
+
+:root[data-high-contrast="true"] :focus-visible {
+  outline: 3px solid #003f8c;
+  outline-offset: 2px;
+}
+
+:root[data-theme="dark"][data-high-contrast="true"] :focus-visible {
+  outline-color: #facc15;
+}

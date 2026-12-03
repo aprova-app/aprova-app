@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="aprova-app-database-model" id="9CF229BC-7E46-9BE9-DD5A-BCBA4FF2A6A2" version="3.5">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 16:40:50 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>9CF229BC-7E46-9BE9-DD5A-BCBA4FF2A6A2</designId>
+</OSDM_Design>

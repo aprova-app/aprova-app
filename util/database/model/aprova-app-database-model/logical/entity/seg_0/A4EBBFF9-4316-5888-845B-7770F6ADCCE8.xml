@@ -1,0 +1,103 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A4EBBFF9-4316-5888-845B-7770F6ADCCE8" name="T CLASSE">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>4B1F423E-1A0A-0769-E38C-F921E566A339</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="CD CLASSE" id="00F8BC74-8C75-A494-EBC5-B3875639B598">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>9CFF4AEE-EAFF-2FAC-1470-BA9830E7A949</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DS CLASSE" id="287AC410-9647-996F-603B-863A1C601957">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>28135484-67BF-42A1-74A8-11E6B3370350</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DT CADASTRO" id="7139EB58-4059-70BD-2C65-D495DD0DBC05">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>C6A879DF-CBBE-7322-F404-4D518BCF804D</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ST ATIVO" id="D1D1A4AF-7C70-6A52-C7C5-1CE63CB1F6FA">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>56EEC48B-5E23-50FE-242D-81080C0E540A</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1 CHAR</dataTypeSize>
+<ownDataTypeParameters>1 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="VL PONTUACAO BASE" id="68C72366-B2FB-A817-EF15-520BEC40E0FD">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>D4AD798D-41BA-20CE-D359-B2FAE02C2E96</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="86484A44-E665-C08E-FD55-D44B2784C410" name="T CLASSE PK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 22:28:59 UTC</createdTime>
+<generatorID>78D6DF11-0ACD-0971-9DCC-6F0C0D01C335</generatorID>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<engineerTo>
+<item key="9DCF55FF-3A4B-17E8-C57F-737E17C5D678" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>00F8BC74-8C75-A494-EBC5-B3875639B598</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

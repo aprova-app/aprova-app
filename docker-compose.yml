@@ -1,0 +1,272 @@
+
+services:
+  postgres:
+    image: postgres:${POSTGRES_VERSION}
+    container_name: ${POSTGRES_CONTAINER_NAME}
+
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C.UTF-8"
+
+      TZ: ${TZ}
+      PGTZ: ${PGTZ}
+
+    command:
+      - postgres
+      - -c
+      - listen_addresses=*
+      - -c
+      - max_connections=50
+      - -c
+      - shared_buffers=512MB
+      - -c
+      - effective_cache_size=1GB
+      - -c
+      - maintenance_work_mem=128MB
+      - -c
+      - wal_level=replica
+      - -c
+      - log_connections=on
+      - -c
+      - log_disconnections=on
+      - -c
+      - log_statement=ddl
+
+    ports:
+      - "${POSTGRES_PORT}:5432"
+
+    volumes:
+      - type: bind
+        source: ${POSTGRES_DATA_DIR}
+        target: /var/lib/postgresql
+
+      # Seed do banco
+      - type: bind
+        source: ./util/database/seed
+        target: /seed
+        read_only: true
+
+      # Scripts executados na inicialização do banco
+      - type: bind
+        source: ./util/database/scripts
+        target: /docker-entrypoint-initdb.d
+        read_only: true
+
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+    networks:
+      - aprova-network
+
+  minio:
+    container_name: ${MINIO_CONTAINER_NAME}
+    image: quay.io/minio/aistor/minio:${MINIO_VERSION}
+
+    restart: unless-stopped
+
+    environment:
+      MINIO_ROOT_USER: ${MINIO_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_PASSWORD}
+
+    command:
+      - minio
+      - server
+      - /mnt/data
+      - --license
+      - /minio.license
+      - --console-address
+      - ":9001"
+
+    ports:
+      - "${MINIO_CLI_PORT}:9000"
+      - "${MINIO_CONSOLE_PORT}:9001"
+
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "curl",
+          "--fail",
+          "http://localhost:9000/minio/health/ready"
+        ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+    volumes:
+      # /mnt/data for object storage
+      - type: bind
+        source: ${MINIO_DATA}
+        target: /mnt/data
+
+      # /minio.license for the license file
+      - type: bind
+        source: ${MINIO_LICENSE}
+        target: /minio.license
+
+      # /etc/minio/certs for TLS certificates (if configured)
+      - type: bind
+        source: ${MINIO_CERTS}
+        target: /etc/minio/certs
+
+    networks:
+      - aprova-network
+  
+  minio-load:
+    build:
+      context: ./util/minio
+      dockerfile: Dockerfile
+
+    container_name: aprova-minio-load
+
+    env_file:
+      - .env
+
+    environment:
+      MINIO_ENDPOINT: ${MINIO_ENDPOINT}
+      MINIO_USER: ${MINIO_USER}
+      MINIO_PASSWORD: ${MINIO_PASSWORD}
+      MINIO_USE_SSL: ${MINIO_USE_SSL}
+      BUCKET_NAME: ${BUCKET_NAME}
+      DATA_SOURCE: ${DATA_SOURCE}
+
+    restart: "no"
+
+    depends_on:
+      minio:
+        condition: service_healthy
+
+    networks:
+      - aprova-network
+
+
+
+  backend:
+    build:
+      context: ./back-end
+      dockerfile: Dockerfile
+
+      args:
+        PYTHON_VERSION: ${PYTHON_VERSION}
+        APP_HOME: ${APP_HOME}
+        APT_PACKAGES: ${APT_PACKAGES}
+        PYTHONDONTWRITEBYTECODE: ${PYTHONDONTWRITEBYTECODE}
+        PYTHONUNBUFFERED: ${PYTHONUNBUFFERED}
+
+    container_name: aprova-backend
+
+    command: >
+      sh -c "
+      python manage.py migrate --noinput &&
+      exec python manage.py runserver 0.0.0.0:8000
+      "
+
+    env_file:
+      - .env
+
+    restart: unless-stopped
+
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/usuarios/csrf/', timeout=3)"
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+    # Definição das variáveis de ambiente
+    environment:
+      POSTGRES_HOST: ${POSTGRES_HOST}
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+
+      DJANGO_DEBUG: ${DJANGO_DEBUG}
+      DJANGO_ALLOWED_HOSTS: ${DJANGO_ALLOWED_HOSTS}
+
+      # MinIO
+      MINIO_ENDPOINT: ${MINIO_ENDPOINT}
+      MINIO_ACCESS_KEY: ${MINIO_USER}
+      MINIO_SECRET_KEY: ${MINIO_PASSWORD}
+      MINIO_BUCKET: ${BUCKET_NAME}
+      MINIO_USE_SSL: ${MINIO_USE_SSL}
+
+    # Portas do backend
+    ports:
+      - "8000:8000"
+
+    # Dependências do MinIO e PostgreSQL
+    depends_on:
+      postgres:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+
+    # volumes:
+    #   - ${BACKEND_DATA}:${APP_HOME}
+
+    networks:
+      - aprova-network
+
+  frontend:
+    build:
+      context: ./front-end
+      dockerfile: Dockerfile
+
+    container_name: aprova-frontend
+
+    env_file:
+      - .env
+
+    restart: unless-stopped
+
+    ports:
+      - "12000:5173"
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+    networks:
+      - aprova-network
+
+  nginx:
+    image: nginx:1.31.6
+    container_name: aprova-nginx
+
+    restart: unless-stopped
+
+    ports:
+      - "80:80"
+
+    volumes:
+      - type: bind
+        source: ./util/nginx/server.conf
+        target: /etc/nginx/conf.d/server.conf
+        read_only: true
+
+    networks:
+      - aprova-network
+
+networks:
+  aprova-network:
+    driver: bridge

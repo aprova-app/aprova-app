@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="790AAFED-0C7D-8259-6689-09AFF15EAA01" containerWithKeyObject="4DB637CA-C01E-F8D7-35E3-E5F0445AD527" localFKIndex="99D2D1E3-FE86-4268-ED83-90A7F00B42BA" name="T_QUESTAO_T_IDIOMA_FK">
+<createdBy>luiz</createdBy>
+<createdTime>2026-07-25 20:49:50 UTC</createdTime>
+<ownerDesignName>aprova-app-database-model</ownerDesignName>
+<referredTableLongName>T_IDIOMA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E8726BAD-A584-A18B-61D9-72607E03185D</referredTableID>
+<keyObject>FA87FDB5-BFE8-23C7-1AA9-46FF43E743D0</keyObject>
+<referredKeyID>FA87FDB5-BFE8-23C7-1AA9-46FF43E743D0</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>CD_IDIOMA</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
